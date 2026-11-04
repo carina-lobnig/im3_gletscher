@@ -63,8 +63,8 @@ const data = {
         {
             label: 'Glestcherfläche km2',
             data: daten.map(r => r.glacier_area_km2),
-            borderColor: 'rgb(214 230 234)',
-            backgroundColor: 'rgb(109 158 166)',
+            borderColor: 'rgb(188 212 217)',
+            backgroundColor: 'rgb(94 144 152)',
             yAxisID: 'y1',
         }
     ]
@@ -119,8 +119,8 @@ const data2 = {
                     ? null                  // ... bleibt er null, im Diagramm entsteht eine Lücke
                     : r.mmsle_cumsum / 10   // ... sonst: mm durch 10 teilen = cm
             ),
-            borderColor: 'rgb(214 230 234)',
-            backgroundColor: 'rgb(109 158 166)',
+            borderColor: 'rgb(188 212 217)',
+            backgroundColor: 'rgb(94 144 152)',
             yAxisID: 'y',
         },
         {
@@ -150,7 +150,7 @@ const config2 = {
             y: {
                 type: 'linear',
                 position: 'left',
-                title: { display: true, text: 'Temperaturänderung (°C)' },
+                title: { display: true, text: 'cm' },
                 ticks: {}
             }
         }
@@ -158,3 +158,76 @@ const config2 = {
 };
 
 new Chart(document.getElementById('chart2'), config2);
+
+
+// Balkendiagramm //
+
+const data3 = document.getElementById("chart3");
+
+new Chart(data3, {
+    type: "bar",
+    data: {
+        labels: ["1976–2000", "2001–2024"],
+        datasets: [
+            {
+                label: "Gletscherschwund (km²)",
+                data: [49363.66, 49450.66],
+                backgroundColor: ["#083c4b", "#376E80"],
+            }
+        ]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+            legend: { display: false },
+            title: {
+                display: true,
+                text: "Gletscherschwund im Vergleich"
+            }
+        },
+        scales: {
+            y: {
+                beginAtZero: true,
+                title: { display: true, text: "Verlorene Fläche (km²)" }
+            }
+        }
+    }
+});
+
+
+
+// Balkendiagramm 2//
+
+const data4 = document.getElementById("chart4");
+
+new Chart(data4, {
+    type: "bar",
+    data: {
+        labels: ["1976–2000", "2001–2024"],
+        datasets: [
+            {
+                label: "Gletscherschwund (km²)",
+                data: [49363.66, 49450.66],
+                backgroundColor: ["#083c4b", "#376E80"],
+            }
+        ]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+            legend: { display: false },
+            title: {
+                display: true,
+                text: "Gletscherschwund im Vergleich"
+            }
+        },
+        scales: {
+            y: {
+                beginAtZero: true,
+                title: { display: true, text: "Verlorene Fläche (km²)" }
+            }
+        }
+    }
+});

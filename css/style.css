@@ -282,6 +282,49 @@ header.ende #meer { left: 6.8vw; top: calc(50vh - 13.5vw + 17.5vw); }
     position: relative;
 }
 
+/* Balkendiagramm */
+#grafik3 {
+    width: calc(100% - 2 * var(--margin-rand));  /* Platz für den Seitenrand lassen */
+    max-width: 900px;
+    margin: var(--margin-rand) auto var(--margin-rand);           /* mittig; oben 10vw, unten 0, negativer Wert zieht die Grafik nach oben */
+
+    position: relative;
+    z-index: 40;
+
+    color: var(--col-dunkelblau);
+}
+
+#grafik3 h2{
+    margin-bottom: var(--margin-klein);
+}
+
+#chart3 {
+    z-index: 50;
+    position: relative;
+}
+
+
+/* Balkendiagramm 2 */
+#grafik4 {
+    width: calc(100% - 2 * var(--margin-rand));  /* Platz für den Seitenrand lassen */
+    max-width: 900px;
+    margin: var(--margin-rand) auto var(--margin-rand);           /* mittig; oben 10vw, unten 0, negativer Wert zieht die Grafik nach oben */
+
+    position: relative;
+    z-index: 40;
+
+    color: var(--col-dunkelblau);
+}
+
+#grafik4 h2{
+    margin-bottom: var(--margin-klein);
+}
+
+#chart4 {
+    z-index: 50;
+    position: relative;
+}
+
 .box {
     background-color: var(--col-weiss);
     border: 6px solid var(--col-hellblau);
@@ -325,4 +368,45 @@ header.ende #meer { left: 6.8vw; top: calc(50vh - 13.5vw + 17.5vw); }
     flex-direction: row;
     gap: 3rem;
     justify-content: space-between;
+}
+
+.footer a {
+    color: var(--col-weiss);
+    text-decoration: none;
+}
+
+
+#quellen {
+    background-color: var(--col-dunkelblau);
+}
+
+#quellen a {
+    color: var(--col-weiss);
+    text-decoration: none;
+}
+
+.inhalt{
+    margin-left: var(--margin-rand);
+    color: var(--col-weiss);
+}
+
+#quellen h5 {
+    color: var(--col-weiss);
+    margin-left: var(--margin-rand);
+    margin-bottom: 2vw;
+    text-decoration: underline;
+}
+
+#quellen h2 {
+    margin-top: var(--margin-rand);
+}
+
+#quellen #button {
+    margin-top: var(--margin-rand);
+    background-color: var(--col-hellblau);
+    border-radius: 1.5vw;
+    padding: 1vw;
+    width: 6vw;
+    color: var(--col-dunkelblau);
+    text-decoration: underline;
 }
