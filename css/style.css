@@ -410,3 +410,7 @@ header.ende #meer { left: 6.8vw; top: calc(50vh - 13.5vw + 17.5vw); }
     color: var(--col-dunkelblau);
     text-decoration: underline;
 }
+
+#infografik {
+    margin-top: var(--margin-klein);
+}
